@@ -10,7 +10,7 @@ import java.util.Set;
 public class Agence {
 
     @OneToMany(mappedBy = "agence")
-    private Set<Employe> employes;
+    private Set<Employe> employees;
     @OneToMany(mappedBy = "agence")
     private Set<Vehicule> vehicules;
     @Id

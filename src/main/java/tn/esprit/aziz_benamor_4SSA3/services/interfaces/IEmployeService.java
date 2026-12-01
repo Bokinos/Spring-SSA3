@@ -10,4 +10,6 @@ public interface IEmployeService {
     public void deleteEmploye(Long id);
     public Employe getEmploye(Long id);
     public List<Employe> getEmployes();
+    public Employe desaffecterEmploye(Long idEmploye);
+    public Employe affecterEmploye(Long idEmploye, Long idAgence);
 }

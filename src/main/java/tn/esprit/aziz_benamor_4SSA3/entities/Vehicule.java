@@ -14,6 +14,7 @@ public class Vehicule {
     private Long idVehicule;
     private String immatriculation;
     private String marque;
+    private String modele;
     private BigDecimal tarifJournalier;
     @Enumerated(EnumType.STRING)
     private CategorieVehicule categorie;

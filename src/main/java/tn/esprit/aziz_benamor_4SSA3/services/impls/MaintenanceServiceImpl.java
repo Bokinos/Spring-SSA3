@@ -7,6 +7,7 @@ import tn.esprit.aziz_benamor_4SSA3.repositories.MaintenanceRepository;
 import tn.esprit.aziz_benamor_4SSA3.services.interfaces.IMaintenanceService;
 
 import java.util.List;
+import java.time.LocalDate;
 
 @AllArgsConstructor
 @Service
@@ -37,5 +38,9 @@ public class MaintenanceServiceImpl implements IMaintenanceService {
     @Override
     public List<Maintenance> getMaintenances() {
         return maintenanceRepository.findAll();
+    }
+
+    @Override public List<Maintenance> rechercherFinEntre(LocalDate dateDebut, LocalDate dateFin) {
+        return maintenanceRepository.findByDateFinBetween(dateDebut, dateFin);
     }
 }

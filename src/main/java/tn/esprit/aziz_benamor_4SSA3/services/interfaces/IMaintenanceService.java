@@ -10,4 +10,5 @@ public interface IMaintenanceService {
     public void deleteMaintenance(Long id);
     public Maintenance getMaintenance(Long id);
     public List<Maintenance> getMaintenances();
+    List<Maintenance> rechercherFinEntre(java.time.LocalDate dateDebut, java.time.LocalDate dateFin);
 }

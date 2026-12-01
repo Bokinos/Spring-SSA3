@@ -6,6 +6,7 @@ import tn.esprit.aziz_benamor_4SSA3.entities.Maintenance;
 import tn.esprit.aziz_benamor_4SSA3.services.interfaces.IMaintenanceService;
 
 import java.util.List;
+import java.time.LocalDate;
 
 @AllArgsConstructor
 @RestController
@@ -36,5 +37,10 @@ public class MaintenanceController {
     @GetMapping("/getAll")
     public List<Maintenance> getMaintenances() {
         return maintenanceService.getMaintenances();
+    }
+
+    @GetMapping("/recherche/fin-entre")
+    public List<Maintenance> rechercherFinEntre(@RequestParam LocalDate dateDebut, @RequestParam LocalDate dateFin) {
+        return maintenanceService.rechercherFinEntre(dateDebut, dateFin);
     }
 }

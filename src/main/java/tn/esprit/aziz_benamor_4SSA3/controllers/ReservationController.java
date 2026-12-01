@@ -6,6 +6,7 @@ import tn.esprit.aziz_benamor_4SSA3.entities.Reservation;
 import tn.esprit.aziz_benamor_4SSA3.services.interfaces.IReservationService;
 
 import java.util.List;
+import java.time.LocalDate;
 
 @AllArgsConstructor
 @RestController
@@ -37,4 +38,10 @@ public class ReservationController {
     public List<Reservation> getReservations() {
         return reservationService.getReservations();
     }
+
+    @GetMapping("/recherche/debut-apres")
+    public List<Reservation> rechercherDebutApres(@RequestParam LocalDate date) { return reservationService.rechercherDebutApres(date); }
+
+    @GetMapping("/recherche/fin-avant")
+    public List<Reservation> rechercherFinAvant(@RequestParam LocalDate date) { return reservationService.rechercherFinAvant(date); }
 }

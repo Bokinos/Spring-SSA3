@@ -10,4 +10,6 @@ public interface IReservationService {
     public void deleteReservation (Long id);
     public Reservation getReservation (Long id);
     public List<Reservation> getReservations();
+    List<Reservation> rechercherDebutApres(java.time.LocalDate date);
+    List<Reservation> rechercherFinAvant(java.time.LocalDate date);
 }
